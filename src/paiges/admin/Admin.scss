@@ -1,0 +1,79 @@
+#admin {
+  padding: 40px 0;
+  .admin {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+    h1 {
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: clamp(12px, 4vw, 32px);
+      color: #33332d;
+    }
+    &--nav {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      &__input {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+         select {
+          width: clamp(100px, 30vw, 365px);
+          height: clamp(40px, 5vw, 67px);
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: clamp(12px, 2vw, 24px);
+          padding-left: 20px;
+          border-radius: 10px;
+          background: #d9d9d9;
+          border: none;
+          outline: none;
+        }
+        input {
+          outline: none;
+          border: none;
+          width: clamp(120px, 30vw, 549px);
+          height: clamp(40px, 5vw, 67px);
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: clamp(12px, 2vw, 24px);
+          padding-left: 20px;
+          border-radius: 10px;
+          background: #d9d9d9;
+        }
+        button {
+          width: clamp(120px, 20vw, 260px);
+          height: clamp(30px, 20vw, 80px);
+          background: #ddaa27;
+          border: none;
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 36px;
+          color: white;
+          border-radius: 10px;
+          
+        }
+      }
+      &__textarea {
+        textarea {
+          height: clamp(100px, 15vw, 267px);
+          width: clamp(120px, 40vw, 447px);
+          background: #d9d9d9;
+          padding-left: 30px;
+          padding-top: 30px;
+          border-radius: 10px;
+          font-family: MS Gothic;
+          font-weight: 400;
+          font-size: clamp(12px, 4vw, 36px);
+          text-align: center;
+          color: #000000;
+        }
+      }
+    }
+  }
+}

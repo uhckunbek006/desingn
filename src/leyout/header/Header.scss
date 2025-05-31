@@ -1,0 +1,32 @@
+#header {
+  padding: 10px 0;
+  background: white;
+  position: sticky;
+  top: 0;
+
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    img {
+      width: clamp(30px, 10vw, 87px);
+      height: clamp(20px, 10vw, 75px);
+    }
+    &--nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      a {
+        font-family: Montserrat;
+        font-weight: 500;
+        font-size: clamp(12px, 4vw, 28px);
+        color: #000000;
+        line-height: 100%;
+        letter-spacing: 0%;
+      }
+      .active{
+        color: red;
+      }
+    }
+  }
+}

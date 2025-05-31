@@ -1,0 +1,113 @@
+#orders {
+  padding: 50px 0;
+  .orders {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    h1 {
+      font-family: Montserrat;
+      font-weight: 500;
+      font-size: clamp(12px, 4vw, 32px);
+      text-align: center;
+      color: #33332d;
+    }
+    &--nav {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 30px;
+      &__block {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        width: clamp(200px, 60vw, 870px);
+        height: clamp(50px, 40vw, 150px);
+        background: #d9d9d9;
+        img {
+          width: 27%;
+          height: 80%;
+          border-radius: 10px;
+        }
+        &--text {
+          display: flex;
+          align-items: flex-start;
+          justify-content: space-between;
+          flex-direction: column;
+          gap: 30px;
+          h2 {
+            font-family: Montserrat;
+            font-weight: 500;
+            font-size: 36px;
+            color: #000000;
+          }
+          h3 {
+            font-family: Montserrat;
+            font-weight: 500;
+            font-size: 24px;
+            color: #000000;
+          }
+        }
+        &--btn {
+          width: 190px;
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          gap: 20px;
+          h4 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Montserrat;
+            font-weight: 500;
+            font-size: 20px;
+            border-radius: 10px;
+            height: 40px;
+            width: 100%;
+            background: red;
+            color: white;
+            text-align: center;
+          }
+          &__but {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            button {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              border: none;
+              width: 60px;
+              height: 40px;
+              background: #ddaa27;
+              border-radius: 10px;
+              font-family: Montserrat;
+              font-weight: 500;
+              font-size: 36px;
+            }
+            h5 {
+              font-family: Montserrat;
+              font-weight: 500;
+              font-size: 24px;
+              color: #000000;
+            }
+          }
+        }
+      }
+      .btn {
+        
+          width: 254px;
+          height: 70px;
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 36px;
+          background: #20953a;
+          color: white;
+          border: none;
+          border-radius: 10px;
+        }
+      
+    }
+  }
+}
