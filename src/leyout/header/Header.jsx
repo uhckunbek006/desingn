@@ -12,7 +12,7 @@ const Header = () => {
             <img src={headerlogo} alt="" />
           </Link>
           <div className="header--nav">
-            <NavLink to={"/menu"}>Menu</NavLink>
+            <NavLink to={"/"}>Menu</NavLink>
             <NavLink to={"/orders"}>Orders</NavLink>
             <NavLink to={"/admin"}>Admin</NavLink>
           </div>

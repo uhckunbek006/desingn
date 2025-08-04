@@ -1,4 +1,4 @@
-import React, { useContext, useEffect } from "react";
+import React, { useContext } from "react";
 import "./Menu.scss";
 import { Design } from "../../context";
 
@@ -7,10 +7,19 @@ const Menu = () => {
 
   function AddOrder(item) {
     let res = JSON.parse(localStorage.getItem("order")) || [];
-    let result = [...res, item];
-    localStorage.setItem("order", JSON.stringify(result));
-  }
 
+    const existingItem = res.find((el) => el._id === item._id);
+
+    if (existingItem) {
+      res = res.map((el) =>
+        el._id === item._id ? { ...el, quantity: el.quantity + 1 } : el
+      );
+    } else {
+      res.push({ ...item, quantity: 1 });
+    }
+
+    localStorage.setItem("order", JSON.stringify(res));
+  }
 
   return (
     <div id="menu">

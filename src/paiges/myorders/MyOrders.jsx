@@ -5,33 +5,30 @@ import { Design } from "../../context";
 const MyOrders = () => {
   const { order, setOrder } = useContext(Design);
 
-  function delOrder(id) {
-    const updated = order.filter((el) => el._id !== id);
-    localStorage.setItem("order", JSON.stringify(updated));
-    setOrder(updated);
+  function delOrder(item) {
+    let res = order.filter((el) => el._id !== item);
+    localStorage.setItem("order", JSON.stringify(res));
+    setOrder(res);
   }
-
   function Remove() {
     localStorage.removeItem("order");
-    setOrder([]);
   }
 
-  function increment(id) {
-    const updated = order.map((el) =>
-      el._id === id ? { ...el, quantity: el.quantity + 1 } : el
-    );
-    localStorage.setItem("order", JSON.stringify(updated));
-    setOrder(updated);
+  function incriment(item) {
+    let changeQuantity = order.map((el) => {
+      return el._id === item ? { ...el, quantity: el.quantity + 1 } : el;
+    });
+    localStorage.setItem("basket", JSON.stringify(changeQuantity));
+    setOrder(changeQuantity);
   }
-
-  function decrement(id) {
-    const updated = order.map((el) =>
-      el._id === id
-        ? { ...el, quantity: el.quantity > 1 ? el.quantity - 1 : 1 }
+  function decrement(item) {
+    let changeQuantity = order.map((el) =>
+      el._id === item
+        ? { ...el, quantity: el.quantity > 1 ? el.quantity - 1 : el.quantity }
         : el
     );
-    localStorage.setItem("order", JSON.stringify(updated));
-    setOrder(updated);
+    localStorage.setItem("basket", JSON.stringify(changeQuantity));
+    setOrder(changeQuantity);
   }
 
   return (
@@ -52,16 +49,14 @@ const MyOrders = () => {
                   <div className="orders--nav__block--btn__but">
                     <button onClick={() => decrement(el._id)}>-</button>
                     <h5>{el.quantity}</h5>
-                    <button onClick={() => increment(el._id)}>+</button>
+                    <button onClick={() => incriment(el._id)}>+</button>
                   </div>
                 </div>
               </div>
             ))}
-            {order.length > 0 && (
-              <button onClick={Remove} className="btn">
-                Clear All Orders
-              </button>
-            )}
+            <button onClick={() => Remove()} className="btn">
+              to order
+            </button>
           </div>
         </div>
       </div>

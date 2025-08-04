@@ -14,7 +14,7 @@ function App() {
     },
     {
       id: 2,
-      path: "menu",
+      path: "/",
       element: <Menu />,
     },
     {
